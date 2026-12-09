@@ -1,0 +1,37 @@
+<section id="featured-stories" class="featured-stories" aria-labelledby="featured-stories-title">
+    <div class="container">
+        <div class="featured-stories-heading">
+            <p class="stories-eyebrow">A closer look</p>
+            <h2 id="featured-stories-title">From idea to working infrastructure</h2>
+            <p>Explore the decisions, architecture, and lessons behind two of my projects.</p>
+        </div>
+        <div class="featured-stories-grid">
+            {{ with .Site.GetPage "/how-this-site-works" }}
+            <a class="story-card" href="{{ .RelPermalink }}">
+                <div class="story-image story-architecture">
+                    <img src="{{ "/images/architecture/site-hosting.svg" | relURL }}" alt="The website request path from a visitor through CloudFront to private S3." width="1000" height="280" loading="lazy">
+                </div>
+                <div class="story-content">
+                    <span class="stories-eyebrow">Hugo · Terraform · AWS</span>
+                    <h3>{{ .Title }}</h3>
+                    <p>You’re browsing an infrastructure project. See how three repositories, a private S3 origin, and CloudFront bring this portfolio online.</p>
+                    <span class="story-action">Explore the architecture</span>
+                </div>
+            </a>
+            {{ end }}
+            {{ with .Site.GetPage "/case-studies/homelab-ipam" }}
+            <a class="story-card" href="{{ .RelPermalink }}">
+                <div class="story-image story-dashboard">
+                    <img src="{{ "/images/case-studies/ipam-dashboard.png" | relURL }}" alt="Homelab IPAM dashboard with fictional device names, addresses, and last-seen times." width="1504" height="1046" loading="lazy">
+                </div>
+                <div class="story-content">
+                    <span class="stories-eyebrow">Node.js · Docker · Networking</span>
+                    <h3>{{ .Title }}</h3>
+                    <p>A network scan is only a snapshot. Here’s how I turned it into a useful inventory, with hostname fallbacks and device history that survives restarts.</p>
+                    <span class="story-action">Read the case study</span>
+                </div>
+            </a>
+            {{ end }}
+        </div>
+    </div>
+</section>

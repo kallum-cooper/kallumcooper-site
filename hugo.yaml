@@ -201,6 +201,8 @@ params:
       - title: "kallumcooper.co.uk infrastructure"
         content: "Production environment stack that composes the module library to deploy the live site on AWS (Route 53, ACM, CloudFront, private S3)."
         image: /images/projects/hugo.svg
+        caseStudy: /how-this-site-works/
+        caseStudyLabel: "Explore the architecture"
         featured:
           name: "GitHub"
           link: "https://github.com/kallum-cooper/kallumcooper-infra"
