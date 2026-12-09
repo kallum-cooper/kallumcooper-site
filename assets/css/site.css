@@ -104,6 +104,111 @@
     }
 }
 
+/* Verified credentials in About Me. */
+#about .about-certifications {
+    margin: 0 1rem 2rem;
+}
+
+#about .certifications-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 1rem;
+}
+
+#about .certifications-heading h4 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+#about .certifications-heading > a {
+    font-size: 0.9rem;
+}
+
+#about .certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+#about a.certification-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem;
+    border: 1px solid var(--text-secondary-color);
+    border-radius: 1rem;
+    background: var(--secondary-color);
+    color: var(--text-color) !important;
+    text-decoration: none;
+    text-align: center;
+}
+
+#about a.certification-card::after {
+    content: none;
+}
+
+#about a.certification-card:hover,
+#about a.certification-card:focus-visible {
+    border-color: var(--text-link-color);
+    outline: 2px solid var(--text-link-color);
+    outline-offset: 3px;
+}
+
+#about .certification-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+#about .certification-details {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+}
+
+#about .certification-details h5 {
+    font-size: 1.05rem;
+    line-height: 1.45;
+    margin: 0 0 0.4rem;
+}
+
+#about .certification-issuer,
+#about .certification-date {
+    color: var(--text-secondary-color);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin: 0 0 0.35rem;
+}
+
+#about .certification-verify {
+    color: var(--text-link-color);
+    font-size: 0.9rem;
+    margin-top: auto;
+    padding-top: 0.5rem;
+}
+
+@media (max-width: 575.98px) {
+    #about .certifications-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #about a.certification-card {
+        padding: 1rem;
+        gap: 0.85rem;
+    }
+
+    #about .certification-card img {
+        width: 64px;
+        height: 64px;
+    }
+}
+
 /* Long-form project and architecture pages. */
 .portfolio-page {
     font-family: "Alata", sans-serif;
