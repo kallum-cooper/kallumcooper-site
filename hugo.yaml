@@ -32,7 +32,7 @@ Menus:
 
 params:
   title: "Kallum Cooper"
-  description: "Mid-Level Operations Engineer specialising in infrastructure automation, cloud, and enterprise networking. This site is part of my Terraform module portfolio and as such was built using Terraform and hosted via AWS."
+  description: "Cloud Operations Engineer specialising in infrastructure automation, cloud, and enterprise networking. This site is part of my Terraform module portfolio and as such was built using Terraform and hosted via AWS."
   favicon: "/favicon.svg"
 
   useBootstrapCDN: false
@@ -66,7 +66,7 @@ params:
     enable: true
     intro: "Hi, I'm"
     title: "Kallum Cooper"
-    subtitle: "Mid-Level Operations Engineer"
+    subtitle: "Cloud Operations Engineer"
     content: "I build reliable infrastructure with Terraform and automation — spanning AWS, Linux/Windows estates, and enterprise networking. This site is part of my Terraform module portfolio and as such was built using Terraform and hosted via AWS."
     image: /images/hero.png
     Width: 520
@@ -93,7 +93,7 @@ params:
     align: center
     image: images/me.jpeg
     content: |-
-      Mid-level operations engineer with a strong background in automation, monitoring, and secure infrastructure. Previously served in the Royal Air Force in network-focused roles, delivering resilient solutions in high-pressure environments. I also run a Proxmox-based homelab and a Terraform/Ansible-provisioned Kubernetes cluster for continuous learning and portfolio work.
+      Cloud Operations Engineer with a strong background in automation, monitoring, and secure infrastructure. Previously served in the Royal Air Force in network-focused roles, delivering resilient solutions in high-pressure environments. I also run a Proxmox-based homelab and a Terraform/Ansible-provisioned Kubernetes cluster for continuous learning and portfolio work.
     skills:
       enable: true
       title: "Skills & tools"
@@ -113,7 +113,7 @@ params:
       - company: "Amplience"
         companyUrl: "https://amplience.com/"
         jobs:
-          - name: "Mid-Level Operations Engineer"
+          - name: "Cloud Operations Engineer"
             date: "2026 - Present"
             content: |-
               Supporting and improving cloud infrastructure across AWS-focused environments, working closely with operations and engineering teams to keep systems secure, observable, resilient, and production-ready.

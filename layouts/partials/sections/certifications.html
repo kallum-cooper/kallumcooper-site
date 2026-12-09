@@ -1,0 +1,21 @@
+{{ with (readFile "data/certifications.json" | transform.Unmarshal) }}
+<section class="about-certifications" aria-labelledby="certifications-title">
+    <div class="certifications-heading">
+        <h4 id="certifications-title">Certifications &amp; badges</h4>
+        <a href="{{ .profile }}" target="_blank" rel="noopener noreferrer">View Credly profile</a>
+    </div>
+    <div class="certifications-grid">
+        {{ range sort .items "issued" "desc" }}
+        <a class="certification-card" href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-label="Verify {{ .name }} on Credly (opens in a new tab)">
+            <img src="{{ .image | relURL }}" alt="" width="100" height="100" loading="lazy" decoding="async">
+            <div class="certification-details">
+                <h5>{{ .name }}</h5>
+                <p class="certification-issuer">{{ .issuer }}</p>
+                <p class="certification-date">Issued <time datetime="{{ .issued }}">{{ time.Format "Jan 2006" .issued }}</time>{{ with .expires }} · Expires <time datetime="{{ . }}">{{ time.Format "Jan 2006" . }}</time>{{ end }}</p>
+                <span class="certification-verify">Verify on Credly</span>
+            </div>
+        </a>
+        {{ end }}
+    </div>
+</section>
+{{ end }}

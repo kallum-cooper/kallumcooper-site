@@ -1,0 +1,29 @@
+{
+  "profile": "https://www.credly.com/users/kallum-cooper/badges/credly",
+  "items": [
+    {
+      "name": "AWS Certified CloudOps Engineer – Associate",
+      "issuer": "Amazon Web Services Training and Certification",
+      "issued": "2026-12-08",
+      "expires": "2029-12-08",
+      "image": "/images/certifications/aws-cloudops-engineer-associate.png",
+      "url": "https://www.credly.com/badges/b6049a07-2c88-42a5-84cd-e17cfeb7bf01/public_url"
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services Training and Certification",
+      "issued": "2024-12-06",
+      "expires": "2029-12-08",
+      "image": "/images/certifications/aws-cloud-practitioner.png",
+      "url": "https://www.credly.com/badges/45eccaae-dab0-4a8c-a830-ea217e774237/public_url"
+    },
+    {
+      "name": "CCNA: Enterprise Networking, Security, and Automation",
+      "issuer": "Cisco",
+      "issued": "2022-12-15",
+      "expires": null,
+      "image": "/images/certifications/cisco-ccna-ensa.png",
+      "url": "https://www.credly.com/badges/4775ab3a-68f9-4dcb-9299-3eadf32b45b6/public_url"
+    }
+  ]
+}
