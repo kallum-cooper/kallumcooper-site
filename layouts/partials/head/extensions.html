@@ -1,5 +1,7 @@
 {{- $siteCSS := resources.Get "css/site.css" | fingerprint -}}
 <link rel="stylesheet" href="{{ $siteCSS.RelPermalink }}" integrity="{{ $siteCSS.Data.Integrity }}" media="all">
+{{- $faviconJS := resources.Get "js/animated-favicon.js" | fingerprint -}}
+<script src="{{ $faviconJS.RelPermalink }}" integrity="{{ $faviconJS.Data.Integrity }}" defer></script>
 
 {{- with .Site.Params.visitCounter }}
 {{- if and .enable .counterUrl }}
