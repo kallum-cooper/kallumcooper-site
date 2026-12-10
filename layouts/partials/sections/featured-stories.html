@@ -1,11 +1,29 @@
-<section id="featured-stories" class="featured-stories" aria-labelledby="featured-stories-title">
+<section id="featured-stories" class="featured-stories" aria-labelledby="featured-stories-title" aria-roledescription="carousel">
     <div class="container">
         <div class="featured-stories-heading">
             <p class="stories-eyebrow">A closer look</p>
             <h2 id="featured-stories-title">From idea to working infrastructure</h2>
-            <p>Explore the decisions, architecture, and lessons behind two of my projects.</p>
+            <p>Explore the decisions, architecture, and lessons behind my projects.</p>
         </div>
-        <div class="featured-stories-grid">
+        <div class="story-controls" hidden>
+            <button type="button" data-story-action="previous" aria-controls="featured-stories-track">Previous</button>
+            <button type="button" data-story-action="next" aria-controls="featured-stories-track">Next</button>
+            <button type="button" data-story-action="toggle" aria-controls="featured-stories-track">Pause automatic scrolling</button>
+        </div>
+        <div id="featured-stories-track" class="featured-stories-grid">
+            {{ with .Site.GetPage "/case-studies/website-cicd" }}
+            <a class="story-card" href="{{ .RelPermalink }}">
+                <div class="story-image story-architecture">
+                    <img src="{{ "/images/projects/website-cicd.svg" | relURL }}" alt="GitHub, Hugo, S3, and CloudFront linked as a deployment pipeline." width="1200" height="630" loading="lazy">
+                </div>
+                <div class="story-content">
+                    <span class="stories-eyebrow">GitHub Actions · CI/CD · AWS</span>
+                    <h3>{{ .Title }}</h3>
+                    <p>From a merged pull request to a refreshed website. Follow the automated Hugo build, S3 publishing, and CloudFront cache invalidation.</p>
+                    <span class="story-action">Explore the pipeline</span>
+                </div>
+            </a>
+            {{ end }}
             {{ with .Site.GetPage "/how-this-site-works" }}
             <a class="story-card" href="{{ .RelPermalink }}">
                 <div class="story-image story-architecture">
@@ -35,3 +53,5 @@
         </div>
     </div>
 </section>
+{{- $storiesJS := resources.Get "js/featured-stories.js" | fingerprint -}}
+<script src="{{ $storiesJS.RelPermalink }}" integrity="{{ $storiesJS.Data.Integrity }}" defer></script>

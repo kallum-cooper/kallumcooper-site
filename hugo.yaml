@@ -164,6 +164,19 @@ params:
   projects:
     enable: true
     items:
+      - title: "Website CI/CD improvements"
+        content: "Automating Hugo builds, S3 publishing, and CloudFront cache invalidation with GitHub Actions, with a review of the next steps for safer releases."
+        image: /images/projects/website-cicd.svg
+        caseStudy: /case-studies/website-cicd/
+        caseStudyLabel: "Explore the pipeline"
+        featured:
+          name: "GitHub"
+          link: "https://github.com/kallum-cooper/kallumcooper-site/blob/main/.github/workflows/deploy.yml"
+        badges:
+          - "GitHub Actions"
+          - "CI/CD"
+          - "AWS"
+
       - title: "Homelab MCP"
         content: "A TypeScript MCP server that connects AI assistants to homelab inventory and guarded Proxmox guest operations, with canonical resource identities and audit logging."
         image: /images/projects/homelab-mcp.svg
