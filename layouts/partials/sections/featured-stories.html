@@ -5,11 +5,7 @@
             <h2 id="featured-stories-title">From idea to working infrastructure</h2>
             <p>Explore the decisions, architecture, and lessons behind my projects.</p>
         </div>
-        <div class="story-controls" hidden>
-            <button type="button" data-story-action="previous" aria-controls="featured-stories-track">Previous</button>
-            <button type="button" data-story-action="next" aria-controls="featured-stories-track">Next</button>
-            <button type="button" data-story-action="toggle" aria-controls="featured-stories-track">Pause automatic scrolling</button>
-        </div>
+        <div class="featured-stories-viewport">
         <div id="featured-stories-track" class="featured-stories-grid">
             {{ with .Site.GetPage "/case-studies/website-cicd" }}
             <a class="story-card" href="{{ .RelPermalink }}">
@@ -50,6 +46,7 @@
                 </div>
             </a>
             {{ end }}
+        </div>
         </div>
     </div>
 </section>
