@@ -1,0 +1,23 @@
+<span class="hero-social-links">
+    {{ range .Site.Params.hero.socialLinks.fontAwesomeIcons }}
+    {{ $label := .label | default "Social profile" }}
+    {{ $brand := "" }}
+    {{ if in .icon "github" }}{{ $label = "GitHub" }}{{ $brand = "github" }}{{ end }}
+    {{ if in .icon "linkedin" }}{{ $label = "LinkedIn" }}{{ $brand = "linkedin" }}{{ end }}
+    {{ if hasPrefix .url "mailto:" }}{{ $label = "Email me" }}{{ end }}
+    <a href="{{ .url }}" class="btn social-icon{{ with $brand }} social-{{ . }}{{ end }}" aria-label="{{ $label }}" title="{{ $label }}"
+       {{ if and (not (hasPrefix .url "#")) (not (hasPrefix .url "mailto:")) }}target="_blank" rel="noopener noreferrer"{{ end }}>
+        {{ if $brand }}
+            {{ readFile (printf "themes/hugo-profile/static/fontawesome-6/svgs/brands/%s.svg" $brand) | safeHTML }}
+        {{ else }}
+            <i class="{{ .icon }}" aria-hidden="true"></i>
+        {{ end }}
+    </a>
+    {{ end }}
+    {{ range .Site.Params.hero.socialLinks.customIcons }}
+    <a href="{{ .url }}" class="btn social-icon" aria-label="{{ .label | default "Social profile" }}"
+       {{ if not (hasPrefix .url "#") }}target="_blank" rel="noopener noreferrer"{{ end }}>
+        <img src="{{ .icon }}" alt="" width="32" height="32">
+    </a>
+    {{ end }}
+</span>
