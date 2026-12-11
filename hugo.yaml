@@ -45,6 +45,7 @@ params:
 
   theme:
     defaultTheme: "dark"
+    disableThemeToggle: true
 
   navbar:
     align: ms-auto

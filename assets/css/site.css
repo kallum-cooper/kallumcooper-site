@@ -1,3 +1,36 @@
+/* One dark palette and a continuous midnight background across every page. */
+html.dark {
+    background-color: #080e17 !important;
+    color-scheme: dark;
+}
+
+body.light.dark {
+    background: transparent;
+    isolation: isolate;
+}
+
+body.light.dark::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse at 80% 16%, #123441 0, transparent 52%),
+        radial-gradient(ellipse at 5% 90%, #142240 0, transparent 50%),
+        linear-gradient(150deg, #080e17, #0b1524 55%, #080e17);
+}
+
+body.light.dark > #content,
+body.light.dark > footer,
+body.light.dark > #profileHeader {
+    background-color: transparent !important;
+}
+
+body.light.dark > #profileHeader.showHeaderOnTop {
+    background-color: #080e17f0 !important;
+}
+
 /* Match the opening statement's Alata font across these sections. */
 #about,
 #experience,
